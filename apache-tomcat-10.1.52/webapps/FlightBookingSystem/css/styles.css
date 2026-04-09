@@ -1,0 +1,6 @@
+/* Tailwind CSS handles most styling, but we can set up some base styles if needed */
+body.app-bg {
+    @apply bg-slate-50;
+    font-family: 'Inter', sans-serif;
+}
+

@@ -1,0 +1,384 @@
+17-Mar-2026 10:40:38.810 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+17-Mar-2026 10:40:38.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+17-Mar-2026 10:40:38.816 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+17-Mar-2026 10:40:38.821 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+17-Mar-2026 10:40:38.922 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+17-Mar-2026 10:40:38.933 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [186] milliseconds
+17-Mar-2026 10:40:38.946 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+17-Mar-2026 10:40:38.946 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+17-Mar-2026 10:40:38.949 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+17-Mar-2026 10:40:39.044 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [94] ms
+17-Mar-2026 10:40:39.045 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+17-Mar-2026 10:40:39.057 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [12] ms
+17-Mar-2026 10:40:39.057 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+17-Mar-2026 10:40:39.141 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [84] ms
+17-Mar-2026 10:40:39.141 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+17-Mar-2026 10:40:39.147 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+17-Mar-2026 10:40:39.147 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem]
+17-Mar-2026 10:40:39.225 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+17-Mar-2026 10:40:39.228 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem] has finished in [81] ms
+17-Mar-2026 10:40:39.228 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+17-Mar-2026 10:40:39.236 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [8] ms
+17-Mar-2026 10:40:39.238 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+17-Mar-2026 10:40:39.244 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [310] milliseconds
+17-Mar-2026 10:57:28.461 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+17-Mar-2026 10:57:28.462 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+17-Mar-2026 10:57:28.465 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+17-Mar-2026 10:57:28.473 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+17-Mar-2026 10:57:28.474 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:05:38.543 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:05:38.545 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:05:38.557 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+07-Apr-2026 22:05:38.562 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+07-Apr-2026 22:05:38.663 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:05:38.679 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [212] milliseconds
+07-Apr-2026 22:05:38.692 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+07-Apr-2026 22:05:38.692 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+07-Apr-2026 22:05:38.695 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+07-Apr-2026 22:05:38.797 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [101] ms
+07-Apr-2026 22:05:38.797 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+07-Apr-2026 22:05:38.810 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [13] ms
+07-Apr-2026 22:05:38.810 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+07-Apr-2026 22:05:38.895 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [85] ms
+07-Apr-2026 22:05:38.895 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+07-Apr-2026 22:05:38.901 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+07-Apr-2026 22:05:38.901 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem]
+07-Apr-2026 22:05:38.988 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+07-Apr-2026 22:05:38.991 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem] has finished in [90] ms
+07-Apr-2026 22:05:38.991 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+07-Apr-2026 22:05:38.998 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [7] ms
+07-Apr-2026 22:05:38.999 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:05:39.003 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [322] milliseconds
+07-Apr-2026 22:11:33.654 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+07-Apr-2026 22:11:33.655 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:11:33.656 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+07-Apr-2026 22:11:33.664 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [FlightBookingSystem] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+07-Apr-2026 22:11:33.665 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [FlightBookingSystem] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+07-Apr-2026 22:11:33.666 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:11:33.667 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:11:33.668 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+07-Apr-2026 22:11:33.668 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1396)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:984)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+07-Apr-2026 22:13:04.324 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:13:04.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:13:04.330 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+07-Apr-2026 22:13:04.330 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+07-Apr-2026 22:13:04.330 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+07-Apr-2026 22:13:04.330 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+07-Apr-2026 22:13:04.330 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:13:04.331 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+07-Apr-2026 22:13:04.335 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+07-Apr-2026 22:13:04.430 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:13:04.442 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [179] milliseconds
+07-Apr-2026 22:13:04.455 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+07-Apr-2026 22:13:04.455 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+07-Apr-2026 22:13:04.462 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war]
+07-Apr-2026 22:13:04.631 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+07-Apr-2026 22:13:04.641 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war] has finished in [178] ms
+07-Apr-2026 22:13:04.642 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+07-Apr-2026 22:13:04.650 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [8] ms
+07-Apr-2026 22:13:04.650 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+07-Apr-2026 22:13:04.661 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [11] ms
+07-Apr-2026 22:13:04.661 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+07-Apr-2026 22:13:04.726 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [65] ms
+07-Apr-2026 22:13:04.726 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+07-Apr-2026 22:13:04.732 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+07-Apr-2026 22:13:04.733 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+07-Apr-2026 22:13:04.739 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+07-Apr-2026 22:13:04.740 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:13:04.745 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [302] milliseconds
+07-Apr-2026 22:13:53.370 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+07-Apr-2026 22:13:53.371 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:13:53.373 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+07-Apr-2026 22:13:53.380 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:13:53.383 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:14:04.781 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+07-Apr-2026 22:14:04.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+07-Apr-2026 22:14:04.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+07-Apr-2026 22:14:04.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:14:04.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:14:04.786 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+07-Apr-2026 22:14:04.787 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+07-Apr-2026 22:14:04.792 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+07-Apr-2026 22:14:04.884 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:14:04.894 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [170] milliseconds
+07-Apr-2026 22:14:04.905 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+07-Apr-2026 22:14:04.905 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+07-Apr-2026 22:14:04.912 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war]
+07-Apr-2026 22:14:05.268 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+07-Apr-2026 22:14:05.282 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war] has finished in [369] ms
+07-Apr-2026 22:14:05.283 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+07-Apr-2026 22:14:05.291 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [8] ms
+07-Apr-2026 22:14:05.291 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+07-Apr-2026 22:14:05.302 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [11] ms
+07-Apr-2026 22:14:05.302 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+07-Apr-2026 22:14:05.364 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [62] ms
+07-Apr-2026 22:14:05.364 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+07-Apr-2026 22:14:05.369 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [5] ms
+07-Apr-2026 22:14:05.369 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+07-Apr-2026 22:14:05.375 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+07-Apr-2026 22:14:05.376 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:14:05.380 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [485] milliseconds
+07-Apr-2026 22:14:24.398 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+07-Apr-2026 22:14:24.399 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:14:24.401 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+07-Apr-2026 22:14:24.408 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+07-Apr-2026 22:14:24.410 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:50:05.454 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+08-Apr-2026 22:50:05.455 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+08-Apr-2026 22:50:05.455 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+08-Apr-2026 22:50:05.455 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:50:05.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:50:05.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:50:05.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+08-Apr-2026 22:50:05.474 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+08-Apr-2026 22:50:05.579 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:50:05.590 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [201] milliseconds
+08-Apr-2026 22:50:05.604 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 22:50:05.604 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+08-Apr-2026 22:50:05.613 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war]
+08-Apr-2026 22:50:05.794 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+08-Apr-2026 22:50:05.807 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war] has finished in [192] ms
+08-Apr-2026 22:50:05.807 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+08-Apr-2026 22:50:05.815 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [8] ms
+08-Apr-2026 22:50:05.815 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+08-Apr-2026 22:50:05.826 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [11] ms
+08-Apr-2026 22:50:05.826 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+08-Apr-2026 22:50:05.892 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [66] ms
+08-Apr-2026 22:50:05.892 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+08-Apr-2026 22:50:05.898 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+08-Apr-2026 22:50:05.898 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+08-Apr-2026 22:50:05.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+08-Apr-2026 22:50:05.905 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:50:05.911 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [320] milliseconds
+08-Apr-2026 22:53:36.663 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+08-Apr-2026 22:53:36.664 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:53:36.665 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Apr-2026 22:53:36.676 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [FlightBookingSystem] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+08-Apr-2026 22:53:36.676 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [FlightBookingSystem] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+08-Apr-2026 22:53:36.678 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:53:36.688 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:54:00.297 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+08-Apr-2026 22:54:00.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+08-Apr-2026 22:54:00.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+08-Apr-2026 22:54:00.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+08-Apr-2026 22:54:00.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            26.3.1
+08-Apr-2026 22:54:00.298 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+08-Apr-2026 22:54:00.299 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+08-Apr-2026 22:54:00.299 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS
+08-Apr-2026 22:54:00.299 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+08-Apr-2026 22:54:00.299 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:54:00.299 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/conf/logging.properties
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Apr-2026 22:54:00.303 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52
+08-Apr-2026 22:54:00.304 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+08-Apr-2026 22:54:00.308 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/madhavan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+08-Apr-2026 22:54:00.412 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:54:00.424 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [192] milliseconds
+08-Apr-2026 22:54:00.437 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Apr-2026 22:54:00.437 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+08-Apr-2026 22:54:00.445 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war]
+08-Apr-2026 22:54:00.616 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+08-Apr-2026 22:54:00.627 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/FlightBookingSystem.war] has finished in [180] ms
+08-Apr-2026 22:54:00.627 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs]
+08-Apr-2026 22:54:00.635 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/docs] has finished in [8] ms
+08-Apr-2026 22:54:00.635 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager]
+08-Apr-2026 22:54:00.646 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/manager] has finished in [11] ms
+08-Apr-2026 22:54:00.646 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples]
+08-Apr-2026 22:54:00.712 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/examples] has finished in [66] ms
+08-Apr-2026 22:54:00.712 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT]
+08-Apr-2026 22:54:00.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/ROOT] has finished in [6] ms
+08-Apr-2026 22:54:00.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager]
+08-Apr-2026 22:54:00.724 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/madhavan/Documents/CODE/JAVA/Flight-Booking-App/apache-tomcat-10.1.52/webapps/host-manager] has finished in [6] ms
+08-Apr-2026 22:54:00.726 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 22:54:00.730 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [305] milliseconds
+08-Apr-2026 23:05:33.409 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+08-Apr-2026 23:05:33.410 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 23:05:33.411 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Apr-2026 23:05:33.422 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [FlightBookingSystem] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+08-Apr-2026 23:05:33.422 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [FlightBookingSystem] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+08-Apr-2026 23:05:33.424 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Apr-2026 23:05:33.435 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
